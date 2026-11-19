@@ -12,4 +12,8 @@
   <url><loc>https://waagerecht-app.de/datenschutz</loc><lastmod>2026-11-02</lastmod><priority>0.3</priority></url>
   <url><loc>https://waagerecht-app.de/nutzungsbedingungen</loc><lastmod>2026-11-02</lastmod><priority>0.3</priority></url>
   <url><loc>https://waagerecht-app.de/impressum</loc><lastmod>2026-11-02</lastmod><priority>0.2</priority></url>
+  <url><loc>https://waagerecht-app.de/en/support</loc><lastmod>2026-11-19</lastmod><priority>0.5</priority></url>
+  <url><loc>https://waagerecht-app.de/en/privacy</loc><lastmod>2026-11-19</lastmod><priority>0.3</priority></url>
+  <url><loc>https://waagerecht-app.de/en/terms</loc><lastmod>2026-11-19</lastmod><priority>0.3</priority></url>
+  <url><loc>https://waagerecht-app.de/en/imprint</loc><lastmod>2026-11-19</lastmod><priority>0.2</priority></url>
 </urlset>
